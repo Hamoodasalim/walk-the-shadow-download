@@ -15,6 +15,7 @@
 - للبالغين، ممكن يجمع AdMob معرّفات الجهاز ومعلومات عن التطبيق لعرض الإعلانات وقياسها ومنع
   الاحتيال. سياسة Google: https://policies.google.com/privacy
 - الإعلانات البينية بتظهر للبالغين بس.
+- بأوروبا وبريطانيا وسويسرا، البالغ بيشوف رسالة موافقة من Google أول مرة، وبيقدر يغيّر اختياره بأي وقت من زر «إعدادات خصوصية الإعلانات» بالشاشة الرئيسية.
 
 **الأطفال:** اللعبة مناسبة للأطفال، وما بنجمع عنهم أي معلومات شخصية. إعلاناتهم بتنطلب بمعالجة
 الأطفال حسب سياسة العائلات في Google Play.
@@ -41,7 +42,9 @@ send it yourself, with consent.
 choose to watch one. If you have not confirmed you are an adult, ad requests are tagged as
 child-directed: no personalisation, G-rated, and no advertising ID. For adults, AdMob may collect
 device identifiers and app information to serve and measure ads and to prevent fraud
-(https://policies.google.com/privacy). Interstitial ads are shown to adults only.
+(https://policies.google.com/privacy). Interstitial ads are shown to adults only. In the EEA, UK and Switzerland, adults see Google's
+consent message on first use and can change their choice at any time with the "Ad privacy settings"
+button on the home screen.
 
 **Children:** We collect no personal information from children. Their ad requests are tagged as
 child-directed under Google Play's Families policy.
