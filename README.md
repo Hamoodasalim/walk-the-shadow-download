@@ -4,7 +4,11 @@
 
 ## ⬇️ التنزيل (Android)
 
-**[اكبس هون لتنزيل اللعبة (APK)](https://github.com/Hamoodasalim/walk-the-shadow-download/releases/latest/download/walk-the-shadow.apk)**
+**[اكبس هون لتنزيل اللعبة (27 ميغا)](https://github.com/Hamoodasalim/walk-the-shadow-download/releases/latest/download/walk-the-shadow-arm64.apk)**
+هاي النسخة بتشتغل على معظم التلفونات من آخر 6 سنين.
+
+إذا ما ثبتت، أو طلعتلك رسالة إنها «غير متوافقة»، نزّل النسخة الكاملة:
+**[النسخة لكل التلفونات (52 ميغا)](https://github.com/Hamoodasalim/walk-the-shadow-download/releases/latest/download/walk-the-shadow.apk)**
 
 ## كيف تثبّتها على تلفونك
 1. افتح الرابط فوق من التلفون، واستنّى التنزيل يخلص.
@@ -17,6 +21,7 @@
 - فهمت شو المطلوب بأول مرحلة بدون ما حدا يشرحلك؟
 - وين علقت أو زهقت؟
 - الحركة ناعمة على تلفونك؟ في تقطيع؟
+- في إشي طالع برا الشاشة أو مقصوص؟ (ابعت صورة)
 - شو نوع تلفونك؟
 
 ابعت ملاحظاتك لصاحب اللعبة مباشرة.
@@ -24,4 +29,4 @@
 ---
 نسخة تجريبية للاختبار. ما فيها إعلانات حقيقية، وما بتجمع أي معلومات عنك. تقدّمك محفوظ على تلفونك بس.
 
-*Walk the Shadow: a test build of a rooftop shadow puzzle game. Android only. Download the APK from the link above.*
+*Walk the Shadow: a test build of a rooftop shadow puzzle game. Android only. Download the APK from the links above.*
