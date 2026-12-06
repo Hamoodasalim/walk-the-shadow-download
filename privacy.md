@@ -1,3 +1,11 @@
+# Moved
+
+The privacy policy is now at https://walk-the-shadow.web.app/privacy
+
+سياسة الخصوصية انتقلت إلى: https://walk-the-shadow.web.app/privacy
+
+---
+
 # سياسة الخصوصية — «امشِ عالظل»
 *آخر تحديث: 6 كانون الأول 2026*  ·  English below
 
@@ -11,7 +19,7 @@
 **الحفظ السحابي (اختياري، للبالغين بس):** إذا سجّلت دخول بحساب Google من «الحفظ السحابي»، بنحفظ
 تقدّمك ونقاطك ومشترياتك داخل اللعبة على Google Firebase (Firestore)، مربوطة بمعرّف حسابك، عشان
 ترجعلها على أي جهاز. ما بنرفع عمرك ولا إعداداتك. Firebase بتعرف بريد حسابك عشان تسجيل الدخول.
-هالميزة مش متاحة لمين ما أكّد إنه بالغ. لحذف نسختك من السحابة، راسلنا على البريد تحت.
+هالميزة مش متاحة لمين ما أكّد إنه بالغ. لحذف حسابك ونسختك من السحابة بنفسك: https://walk-the-shadow.web.app/delete-account
 
 **الإعلانات:** اللعبة بتعرض إعلانات من Google AdMob.
 - إعلانات المكافأة اختيارية، وما بتظهر إلا إذا انت طلبتها.
@@ -47,7 +55,7 @@ send it yourself, with consent.
 progress, points and purchases are stored in Google Firebase (Firestore), linked to your account ID,
 so you can restore them on another device. Your age and settings are not uploaded. Firebase uses your
 account email to sign you in. The feature is not offered to anyone who has not confirmed being an
-adult. To delete your cloud copy, email us at the address below.
+adult. To delete your account and cloud copy yourself: https://walk-the-shadow.web.app/delete-account
 
 **Ads:** The game shows ads from Google AdMob. Rewarded ads are optional and start only when you
 choose to watch one. If you have not confirmed you are an adult, ad requests are tagged as
