@@ -1,12 +1,17 @@
 # سياسة الخصوصية — «امشِ عالظل»
-*آخر تحديث: 3 كانون الأول 2026*  ·  English below
+*آخر تحديث: 6 كانون الأول 2026*  ·  English below
 
 **مين احنا:** «امشِ عالظل» لعبة ألغاز من تطوير Mohaammad Salem — mohammadsalem12m@gmail.com.
 
-**شو بتجمع اللعبة نفسها:** ولا إشي بيطلع من جهازك. التقدّم والنقاط والإعدادات محفوظة على
+**شو بتجمع اللعبة نفسها:** إلا إذا شغّلت الحفظ السحابي، ولا إشي بيطلع من جهازك. التقدّم والنقاط والإعدادات محفوظة على
 جهازك بس. لما تفتح اللعبة أول مرة، بنسألك عن سنة ميلادك، وبنحفظ بس إذا انت بالغ ولا لأ. السنة
 نفسها ما بتنحفظ ولا بتنبعت لأي مكان. فيه سجل استخدام محلي (أسماء أحداث وأرقام مراحل)، وما بيطلع
 من الجهاز إلا إذا انت بعثته بإيدك وبموافقتك.
+
+**الحفظ السحابي (اختياري، للبالغين بس):** إذا سجّلت دخول بحساب Google من «الحفظ السحابي»، بنحفظ
+تقدّمك ونقاطك ومشترياتك داخل اللعبة على Google Firebase (Firestore)، مربوطة بمعرّف حسابك، عشان
+ترجعلها على أي جهاز. ما بنرفع عمرك ولا إعداداتك. Firebase بتعرف بريد حسابك عشان تسجيل الدخول.
+هالميزة مش متاحة لمين ما أكّد إنه بالغ. لحذف نسختك من السحابة، راسلنا على البريد تحت.
 
 **الإعلانات:** اللعبة بتعرض إعلانات من Google AdMob.
 - إعلانات المكافأة اختيارية، وما بتظهر إلا إذا انت طلبتها.
@@ -29,14 +34,20 @@
 ---
 
 # Privacy Policy — Walk the Shadow
-*Last updated: 3 December 2026*
+*Last updated: 6 December 2026*
 
 Walk the Shadow is a puzzle game by Mohaammad Salem.
 
-**The game itself collects nothing off your device.** Progress, points and settings stay on the device.
+**Unless you turn on cloud save, the game itself collects nothing off your device.** Progress, points and settings stay on the device.
 On first launch we ask your birth year and store only whether you are an adult. The year is never
 stored or sent. A local usage log (event names, level numbers) never leaves the device unless you
 send it yourself, with consent.
+
+**Cloud save (optional, adults only):** If you sign in with Google under "Cloud save", your in-game
+progress, points and purchases are stored in Google Firebase (Firestore), linked to your account ID,
+so you can restore them on another device. Your age and settings are not uploaded. Firebase uses your
+account email to sign you in. The feature is not offered to anyone who has not confirmed being an
+adult. To delete your cloud copy, email us at the address below.
 
 **Ads:** The game shows ads from Google AdMob. Rewarded ads are optional and start only when you
 choose to watch one. If you have not confirmed you are an adult, ad requests are tagged as
